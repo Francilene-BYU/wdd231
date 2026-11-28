@@ -1,0 +1,101 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+    --azul: #172638;
+    --dourado: #D5AD72;
+    --marfim: #F5F1E8;
+    --verde: #536B61;
+    --texto: #252525;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--marfim);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--azul);
+    color: var(--marfim);
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 5px solid var(--dourado);
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin-top: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-left: 5px solid var(--dourado);
+    border-radius: 6px;
+}
+
+h2 {
+    color: var(--azul);
+    border-bottom: 1px solid var(--dourado);
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: var(--verde);
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 15px auto 30px;
+    border: 1px solid #cccccc;
+}
+
+footer {
+    background-color: var(--azul);
+    color: var(--marfim);
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
