@@ -215,3 +215,52 @@
         justify-content: center;
     }
 }
+
+
+/* =================================
+   PÁGINA SOBRE - TELAS MÉDIAS
+   641px a 1024px
+================================= */
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+    .attractions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "mercado theatro"
+            "dragao dragao"
+            "coco praia"
+            "ponte passeio"
+            "museu museu";
+    }
+
+    .about-page {
+        padding: 2rem;
+    }
+}
+
+/* =================================
+   PÁGINA SOBRE - TELAS GRANDES
+   1025px ou mais
+================================= */
+
+@media screen and (min-width: 1025px) {
+    .attractions-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "mercado theatro dragao"
+            "coco coco praia"
+            "ponte passeio museu";
+    }
+
+    .about-page {
+        padding: 2.5rem;
+    }
+}
+
+/* EFEITO HOVER - DISPOSITIVOS COM MOUSE */
+
+@media screen and (min-width: 641px) and (hover: hover) and (pointer: fine) {
+    .attraction-card img:hover {
+        transform: scale(1.05);
+    }
+}

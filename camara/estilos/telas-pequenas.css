@@ -629,3 +629,129 @@ footer {
         animation: none;
     }
 }
+
+
+/* ================================
+   PÁGINA SOBRE - ESTILOS GERAIS
+================================ */
+
+.about-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.about-intro {
+    margin-bottom: 2rem;
+}
+
+.about-intro h1,
+.attractions-section > h2 {
+    color: #3D405B;
+}
+
+.about-intro p,
+.attractions-intro {
+    line-height: 1.7;
+}
+
+.visit-section {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background-color: #EEEEEE;
+    border-left: 4px solid #3D405B;
+    border-radius: 6px;
+}
+
+.visit-section p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.attractions-section {
+    margin-top: 2rem;
+}
+
+.attractions-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.attraction-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 1rem;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.attraction-card h2 {
+    color: #3D405B;
+    font-size: 1.25rem;
+}
+
+.attraction-card figure {
+    margin: 0 0 1rem;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.attraction-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.attraction-card address {
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    font-style: normal;
+    line-height: 1.5;
+}
+
+.attraction-card p {
+    line-height: 1.6;
+}
+
+.attraction-card button {
+    margin-top: auto;
+    padding: 0.75rem 1rem;
+    color: #FFFFFF;
+    background-color: #3D405B;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.attraction-card button:hover,
+.attraction-card button:focus-visible {
+    background-color: #292B40;
+}
+
+.attraction-card button:focus-visible {
+    outline: 3px solid #9AC9EA;
+    outline-offset: 3px;
+}
+
+/* Layout para telas pequenas: 320px a 640px */
+
+@media screen and (min-width: 320px) and (max-width: 640px) {
+    .attractions-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "mercado"
+            "theatro"
+            "dragao"
+            "coco"
+            "praia"
+            "ponte"
+            "passeio"
+            "museu";
+    }
+}
