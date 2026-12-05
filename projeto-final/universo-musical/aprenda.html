@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda conceitos básicos de música, conheça as famílias dos instrumentos e descubra como a música funciona.">
+    <meta name="author" content="Francilene Ferreira">
+    <title>Universo Musical | Aprenda</title>
+
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+    <link rel="stylesheet" href="estilos/site.css">
+
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Universo Musical</a>
+
+            <button id="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="instrumentos.html">Instrumentos</a></li>
+                    <li><a href="aprenda.html" class="active">Aprenda</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container learning-intro">
+            <h1>Aprenda sobre Música</h1>
+            <p>
+                A música é uma forma de expressão presente em diferentes culturas.
+                Conhecer seus elementos e instrumentos é uma maneira de compreender
+                melhor essa arte.
+            </p>
+        </section>
+
+        <section class="container learning-section">
+            <h2>Os elementos da música</h2>
+
+            <div class="learning-grid">
+                <article class="learning-card">
+                    <h3>Melodia</h3>
+                    <p>É a sequência de notas musicais que formam uma ideia musical,
+                    geralmente reconhecida como a parte principal de uma música.</p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Harmonia</h3>
+                    <p>É a combinação de notas tocadas simultaneamente, formando
+                    acordes que acompanham e enriquecem a melodia.</p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Ritmo</h3>
+                    <p>É a organização dos sons e silêncios no tempo, determinando
+                    a pulsação e o movimento da música.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container learning-section">
+            <h2>As famílias dos instrumentos</h2>
+
+            <p>
+                Os instrumentos podem ser organizados de acordo com a maneira
+                como produzem o som.
+            </p>
+
+            <div class="learning-grid">
+                <article class="learning-card">
+                    <h3>Cordas</h3>
+                    <p>Produzem som pela vibração de cordas. Exemplos:
+                    violino, violoncelo e harpa.</p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Madeiras</h3>
+                    <p>Produzem som pela vibração do ar em seu interior.
+                    Exemplos: flauta, clarinete e oboé.</p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Metais</h3>
+                    <p>Produzem som pela vibração dos lábios do músico
+                    no bocal. Exemplos: trompete, trombone e tuba.</p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Percussão</h3>
+                    <p>Produzem som ao serem golpeados, sacudidos ou raspados.
+                    Exemplos: tímpanos, xilofone e pandeiro.</p>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Teclas</h3>
+                    <p>Possuem teclas que acionam mecanismos de produção sonora.
+                    Exemplo: piano.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container learning-section">
+            <h2>Comece sua jornada musical</h2>
+
+            <p>
+                Você não precisa ser músico para começar a aprender.
+                Explore os instrumentos, descubra seus sons e desenvolva
+                sua curiosidade pelo universo musical.
+            </p>
+
+            <a href="instrumentos.html" class="button">
+                Explorar instrumentos
+            </a>
+        </section>
+
+        <section class="container learning-section">
+            <h2>Entre em contato</h2>
+            <p>Envie sua mensagem ou compartilhe sua experiência com o Universo Musical.</p>
+
+            <form action="agradecimento.html" method="get" class="contact-form">
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="Dúvida">Dúvida</option>
+                    <option value="Sugestão">Sugestão</option>
+                    <option value="Comentário">Comentário</option>
+                </select>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                <button type="submit" class="button">Enviar mensagem</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Universo Musical | Francilene Ferreira</p>
+            <a href="atribuicoes.html">Atribuições</a>
+            <a href="#">Vídeo de demonstração</a>
+        </div>
+    </footer>
+</body>
+</html>

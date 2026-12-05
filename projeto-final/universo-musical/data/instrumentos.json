@@ -1,0 +1,165 @@
+
+[
+    {
+        "id": 1,
+        "nome": "Piano",
+        "familia": "Teclas",
+        "origem": "Itália",
+        "producaoSom": "O som é produzido quando martelos atingem cordas internas ao pressionar as teclas.",
+        "descricao": "O piano é um instrumento de teclas e cordas percutidas. É utilizado em músicas clássicas, populares e contemporâneas.",
+        "imagem": "imagens/piano.webp"
+    },
+    {
+        "id": 2,
+        "nome": "Violino",
+        "familia": "Cordas",
+        "origem": "Itália",
+        "producaoSom": "O som é produzido pela vibração das cordas, geralmente friccionadas por um arco.",
+        "descricao": "O violino é um instrumento de cordas agudo, muito utilizado em orquestras e grupos musicais.",
+        "imagem": "imagens/violino.webp"
+    },
+    {
+        "id": 3,
+        "nome": "Viola",
+        "familia": "Cordas",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração das cordas, geralmente com o uso de um arco.",
+        "descricao": "A viola de arco é um instrumento semelhante ao violino, mas possui tamanho maior e sonoridade mais grave.",
+        "imagem": "imagens/viola.webp"
+    },
+    {
+        "id": 4,
+        "nome": "Violoncelo",
+        "familia": "Cordas",
+        "origem": "Itália",
+        "producaoSom": "O som é produzido pela vibração das cordas friccionadas pelo arco ou dedilhadas.",
+        "descricao": "O violoncelo possui sonoridade profunda e expressiva, sendo utilizado em orquestras e apresentações solo.",
+        "imagem": "imagens/violoncelo.webp"
+    },
+    {
+        "id": 5,
+        "nome": "Contrabaixo",
+        "familia": "Cordas",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração das cordas, tocadas com arco ou dedilhadas.",
+        "descricao": "O contrabaixo é o maior instrumento da família das cordas da orquestra e produz sons graves.",
+        "imagem": "imagens/contrabaixo.webp"
+    },
+    {
+        "id": 6,
+        "nome": "Harpa",
+        "familia": "Cordas",
+        "origem": "Antiguidade",
+        "producaoSom": "O som é produzido quando o músico dedilha suas cordas.",
+        "descricao": "A harpa é um instrumento de cordas dedilhadas, conhecido por sua sonoridade suave e melodiosa.",
+        "imagem": "imagens/harpa.webp"
+    },
+    {
+        "id": 7,
+        "nome": "Flauta",
+        "familia": "Madeiras",
+        "origem": "Antiguidade",
+        "producaoSom": "O som é produzido pela vibração do ar no interior do instrumento.",
+        "descricao": "A flauta transversal é um instrumento de sopro que produz sons claros e delicados.",
+        "imagem": "imagens/flauta.webp"
+    },
+    {
+        "id": 8,
+        "nome": "Clarinete",
+        "familia": "Madeiras",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração de uma palheta simples.",
+        "descricao": "O clarinete é um instrumento de sopro com ampla extensão sonora, utilizado em orquestras e bandas.",
+        "imagem": "imagens/clarinete.webp"
+    },
+    {
+        "id": 9,
+        "nome": "Oboé",
+        "familia": "Madeiras",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração de duas palhetas juntas.",
+        "descricao": "O oboé possui timbre característico e é frequentemente responsável pela afinação da orquestra.",
+        "imagem": "imagens/oboe.webp"
+    },
+    {
+        "id": 10,
+        "nome": "Fagote",
+        "familia": "Madeiras",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração de uma palheta dupla.",
+        "descricao": "O fagote é um instrumento de sopro de registro grave, presente em orquestras e conjuntos de câmara.",
+        "imagem": "imagens/fagote.webp"
+    },
+    {
+        "id": 11,
+        "nome": "Trompete",
+        "familia": "Metais",
+        "origem": "Antiguidade",
+        "producaoSom": "O som é produzido pela vibração dos lábios do músico no bocal.",
+        "descricao": "O trompete é um instrumento de metal conhecido por seu som brilhante e potente.",
+        "imagem": "imagens/trompete.webp"
+    },
+    {
+        "id": 12,
+        "nome": "Trombone",
+        "familia": "Metais",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração dos lábios no bocal e pela movimentação da vara.",
+        "descricao": "O trombone possui uma vara deslizante que permite alterar a altura das notas.",
+        "imagem": "imagens/trombone.webp"
+    },
+    {
+        "id": 13,
+        "nome": "Trompa",
+        "familia": "Metais",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração dos lábios no bocal.",
+        "descricao": "A trompa possui tubos enrolados e um timbre suave, muito utilizado em orquestras.",
+        "imagem": "imagens/trompa.webp"
+    },
+    {
+        "id": 14,
+        "nome": "Tuba",
+        "familia": "Metais",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração dos lábios no bocal.",
+        "descricao": "A tuba é um dos instrumentos mais graves da família dos metais.",
+        "imagem": "imagens/tuba.webp"
+    },
+    {
+        "id": 15,
+        "nome": "Tímpanos",
+        "familia": "Percussão",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração de uma membrana atingida por baquetas.",
+        "descricao": "Os tímpanos são instrumentos de percussão com altura definida, muito utilizados em orquestras.",
+        "imagem": "imagens/timpanos.webp"
+    },
+    {
+        "id": 16,
+        "nome": "Xilofone",
+        "familia": "Percussão",
+        "origem": "África e Ásia",
+        "producaoSom": "O som é produzido ao atingir lâminas de madeira com baquetas.",
+        "descricao": "O xilofone é um instrumento de percussão melódico, formado por lâminas de madeira de diferentes tamanhos.",
+        "imagem": "imagens/xilofone.webp"
+    },
+    {
+        "id": 17,
+        "nome": "Caixa",
+        "familia": "Percussão",
+        "origem": "Europa",
+        "producaoSom": "O som é produzido pela vibração de uma membrana atingida por baquetas.",
+        "descricao": "A caixa é um instrumento de percussão presente em bandas, fanfarras e conjuntos musicais.",
+        "imagem": "imagens/caixa.webp"
+    },
+    {
+        "id": 18,
+        "nome": "Pandeiro",
+        "familia": "Percussão",
+        "origem": "Diversas culturas",
+        "producaoSom": "O som é produzido ao percutir ou agitar a membrana e as platinelas.",
+        "descricao": "O pandeiro é um instrumento de percussão muito presente na música brasileira, especialmente no samba e no choro.",
+        "imagem": "imagens/pandeiro.webp"
+    }
+]
